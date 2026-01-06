@@ -1,0 +1,9 @@
+def sanash():
+    cnt=-1
+    dc={}
+    ls=[1,2,3,4,5,2,3,2,6,7,2,8,2,9,2,3,3,3,3,3]
+    for x in ls:
+        dc[x] = dc.get(x, 0) + 1
+    print(dc)
+    return max(dc, key=dc.get)
+print(sanash())

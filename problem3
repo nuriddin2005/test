@@ -1,0 +1,36 @@
+def search_by_genre(movies, genre):
+    return list(
+        filter(
+            lambda movie: movie["genre"].lower() == genre.lower(),
+            movies
+        )
+    )
+if __name__=="__main__":
+    movies = [
+    {"title": "Inception", "genre": "Sci-Fi", "price": 50000},
+    {"title": "Interstellar", "genre": "Sci-Fi", "price": 200000},
+    {"title": "The Matrix", "genre": "Sci-Fi", "price": 350000},
+    {"title": "Avatar", "genre": "Sci-Fi", "price": 189000},
+
+    {"title": "Titanic", "genre": "Drama", "price": 36000},
+    {"title": "Joker", "genre": "Drama", "price": 145000},
+    {"title": "Forrest Gump", "genre": "Drama", "price": 78000},
+    {"title": "The Shawshank Redemption", "genre": "Drama", "price": 99000},
+
+    {"title": "The Dark Knight", "genre": "Action", "price": 410000},
+    {"title": "Gladiator", "genre": "Action", "price": 125000},
+    {"title": "Mad Max: Fury Road", "genre": "Action", "price": 67000},
+    {"title": "John Wick", "genre": "Action", "price": 250000},
+
+    {"title": "Home Alone", "genre": "Comedy", "price": 18000},
+    {"title": "The Mask", "genre": "Comedy", "price": 56000},
+    {"title": "Mr. Bean's Holiday", "genre": "Comedy", "price": 91000},
+    {"title": "Yes Man", "genre": "Comedy", "price": 220000},
+
+    {"title": "The Conjuring", "genre": "Horror", "price": 134000},
+    {"title": "It", "genre": "Horror", "price": 360000},
+    {"title": "Insidious", "genre": "Horror", "price": 89000},
+    {"title": "A Quiet Place", "genre": "Horror", "price": 275000}
+    ]
+    print(search_by_genre(movies, "Drama"))
+
